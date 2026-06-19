@@ -5,6 +5,7 @@ import { AboutSection } from "@/components/sections/about-section";
 import { WhyVyoraSection } from "@/components/sections/why-vyora-section";
 import { EngageSection } from "@/components/sections/engage-section";
 import { OfferingsSection } from "@/components/sections/offerings-section";
+import { CareersSection } from "@/components/sections/careers-section";
 import { ContactSection } from "@/components/sections/contact-section";
 
 export default function Home() {
@@ -17,6 +18,7 @@ export default function Home() {
         <WhyVyoraSection />
         <EngageSection />
         <OfferingsSection />
+        <CareersSection />
         <ContactSection />
       </main>
       <Footer />

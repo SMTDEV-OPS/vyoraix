@@ -1,7 +1,7 @@
 "use client";
 
 import { MotionDiv } from "@/components/motion";
-import { HeroVisual } from "@/components/graphics/hero-visual";
+import { CallCenterVisual } from "@/components/graphics/call-center-visual";
 import { CapabilityCard } from "@/components/shared/capability-card";
 import { CtaButton } from "@/components/shared/cta-button";
 import { StatsBar } from "@/components/sections/stats-bar";
@@ -14,7 +14,7 @@ export function HomeSection() {
       aria-labelledby="home-heading"
       className="relative min-h-screen"
     >
-      <div className="section-padding mx-auto max-w-7xl pt-28">
+      <div className="section-padding mx-auto max-w-7xl pt-32">
         <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
           <div>
             <MotionDiv
@@ -49,7 +49,7 @@ export function HomeSection() {
             transition={{ duration: 0.8, delay: 0.2 }}
             className="relative"
           >
-            <HeroVisual />
+            <CallCenterVisual variant="hero" />
           </MotionDiv>
         </div>
 

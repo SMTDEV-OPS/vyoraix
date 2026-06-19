@@ -46,7 +46,7 @@ export function Navbar() {
       )}
     >
       <nav
-        className="mx-auto flex h-20 max-w-7xl items-center justify-between px-6 lg:px-8"
+        className="mx-auto flex h-[88px] max-w-7xl items-center justify-between px-6 lg:px-8"
         aria-label="Main navigation"
       >
         <Link
@@ -60,9 +60,9 @@ export function Navbar() {
           <Image
             src="/brand/vyora-logo.png"
             alt="Vyora IX - Intelligent Experience"
-            width={180}
-            height={210}
-            className="h-[72px] w-auto object-contain"
+            width={216}
+            height={252}
+            className="h-[86px] w-auto object-contain"
             priority
           />
         </Link>

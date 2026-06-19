@@ -1,5 +1,6 @@
 "use client";
 
+import { CallCenterVisual } from "@/components/graphics/call-center-visual";
 import { MotionDiv } from "@/components/motion";
 import { SectionHeader } from "@/components/shared/section-header";
 import { Badge } from "@/components/ui/badge";
@@ -99,6 +100,18 @@ export function AboutSection() {
             </div>
           </MotionDiv>
         </div>
+
+        <MotionDiv
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          className="mt-16"
+        >
+          <p className="mb-6 text-center text-sm font-semibold uppercase tracking-wider text-vyora-blue-bright">
+            Handling Customers at Scale
+          </p>
+          <CallCenterVisual variant="strip" />
+        </MotionDiv>
 
         <MotionDiv
           initial={{ opacity: 0, y: 20 }}

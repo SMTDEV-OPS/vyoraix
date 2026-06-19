@@ -14,9 +14,9 @@ export function Footer() {
             <Image
               src="/brand/vyora-logo.png"
               alt="Vyora IX - Intelligent Experience"
-              width={210}
-              height={240}
-              className="h-24 w-auto object-contain"
+              width={252}
+              height={288}
+              className="h-[115px] w-auto object-contain"
             />
             <p className="mt-4 text-sm leading-relaxed text-slate-400">
               Premium BPO and AI customer experience solutions. Where human

@@ -95,7 +95,7 @@ export function ContactForm() {
     setIsSubmitting(false);
     setForm(initialForm);
     toast.success(
-      "Thank you for reaching out. We will connect with you within 4 hours."
+      "Thank you for reaching out. We shall connect with you shortly."
     );
   };
 

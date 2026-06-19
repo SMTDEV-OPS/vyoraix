@@ -28,6 +28,9 @@ import {
   Clock,
   Layers,
   Cpu,
+  ClipboardCheck,
+  MousePointerClick,
+  UserCog,
 } from "lucide-react";
 
 export const NAV_LINKS = [
@@ -35,6 +38,7 @@ export const NAV_LINKS = [
   { label: "About Us", href: "#about" },
   { label: "Engage", href: "#engage" },
   { label: "Offerings", href: "#offerings" },
+  { label: "Careers", href: "#careers" },
   { label: "Contact Us", href: "#contact" },
 ] as const;
 
@@ -306,6 +310,37 @@ export const CONTACT_INFO = {
   address:
     "2509, IIND FLOOR, LANE NO 11, GOVERDHAN BIHARI COLONY, Delhi - 110032",
 } as const;
+
+export const HIRING_PROCESS = [
+  {
+    step: 1,
+    title: "Screening Round",
+    description:
+      "General screening including an interview round aligned to the job description matrix.",
+    icon: ClipboardCheck,
+  },
+  {
+    step: 2,
+    title: "Aptitude Round",
+    description:
+      "General aptitude, English proficiency, communication skills, and typing speed tests (where required).",
+    icon: MousePointerClick,
+  },
+  {
+    step: 3,
+    title: "Voice / Non-Voice Round",
+    description:
+      "MTI check (if required), communication assessment via one-on-one interview using our curated checklist.",
+    icon: Mic,
+  },
+  {
+    step: 4,
+    title: "Operations Round",
+    description:
+      "Final evaluation and assessment by the operations leadership team.",
+    icon: UserCog,
+  },
+] as const;
 
 export const TESTIMONIALS = [
   {
