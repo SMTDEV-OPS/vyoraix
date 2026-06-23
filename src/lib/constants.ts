@@ -304,11 +304,11 @@ export const FOOTER_SERVICES = [
 
 export const CONTACT_INFO = {
   email: "info@vyoraix.com",
-  phone: "9953593653",
-  phoneDisplay: "+91 99535 93653",
+  phone: "9971503007",
+  phoneDisplay: "+91 99715 03007",
   location: "Delhi, India",
   address:
-    "2509, IIND FLOOR, LANE NO 11, GOVERDHAN BIHARI COLONY, Delhi - 110032",
+    "B-500, LANE NO 6, PREM VIHAR, SHIV VIHAR, KARAWAL NAGAR, DELHI 110094",
 } as const;
 
 export const HIRING_PROCESS = [
