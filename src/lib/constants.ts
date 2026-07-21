@@ -306,9 +306,8 @@ export const CONTACT_INFO = {
   email: "info@vyoraix.com",
   phone: "9971503007",
   phoneDisplay: "+91 99715 03007",
-  location: "Delhi, India",
-  address:
-    "B-500, LANE NO 6, PREM VIHAR, SHIV VIHAR, KARAWAL NAGAR, DELHI 110094",
+  location: "Noida, India",
+  address: "Building-91, Block-B, Sector-63, Noida-201309",
 } as const;
 
 export const HIRING_PROCESS = [

@@ -93,7 +93,7 @@ export function ContactSection() {
               <div className="relative">
                 <div className="mb-4 flex items-center gap-2">
                   <MapPin className="size-5 text-vyora-blue-bright" />
-                  <h3 className="font-semibold text-white">Delhi Office</h3>
+                  <h3 className="font-semibold text-white">Noida Office</h3>
                 </div>
                 <div className="relative h-40 overflow-hidden rounded-xl border border-white/10 bg-vyora-navy/50">
                   <svg
