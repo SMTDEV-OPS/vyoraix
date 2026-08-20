@@ -2,6 +2,7 @@
 
 import { Mail, MapPin, Phone } from "lucide-react";
 import { MotionDiv } from "@/components/motion";
+import { CompanyAddress } from "@/components/shared/company-address";
 import { ContactForm } from "@/components/shared/contact-form";
 import { SectionHeader } from "@/components/shared/section-header";
 import { CONTACT_INFO } from "@/lib/constants";
@@ -80,9 +81,7 @@ export function ContactSection() {
                   </div>
                   <div>
                     <p className="text-sm text-slate-400">Location</p>
-                    <p className="font-medium leading-relaxed text-white">
-                      {CONTACT_INFO.address}
-                    </p>
+                    <CompanyAddress />
                   </div>
                 </li>
               </ul>
@@ -148,9 +147,7 @@ export function ContactSection() {
                     />
                   </svg>
                 </div>
-                <p className="mt-4 text-sm text-slate-400">
-                  {CONTACT_INFO.address}
-                </p>
+                <CompanyAddress variant="muted" className="mt-4" />
               </div>
             </div>
           </MotionDiv>

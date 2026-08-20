@@ -307,6 +307,7 @@ export const CONTACT_INFO = {
   phone: "9971503007",
   phoneDisplay: "+91 99715 03007",
   location: "Noida, India",
+  companyName: "VYORA SOLUTION (OPC) PRIVATE LIMITED",
   address: "Building-91, Block-B, Sector-63, Noida-201309",
 } as const;
 

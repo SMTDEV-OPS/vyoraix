@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Separator } from "@/components/ui/separator";
 import { CONTACT_INFO, FOOTER_SERVICES, NAV_LINKS } from "@/lib/constants";
+import { CompanyAddress } from "@/components/shared/company-address";
 
 export function Footer() {
   return (
@@ -81,7 +82,9 @@ export function Footer() {
                   {CONTACT_INFO.phoneDisplay}
                 </a>
               </li>
-              <li className="leading-relaxed">{CONTACT_INFO.address}</li>
+              <li>
+                <CompanyAddress variant="footer" />
+              </li>
             </ul>
           </div>
         </div>
